@@ -15,3 +15,10 @@ A responsive shopping website built using HTML, CSS, and JavaScript.
 
 ## Author
 Kirtilaxmi Nayak
+## 🚀 Live Demo
+👉 https://megamall-website-ten.vercel.app
+
+---
+
+## 📁 GitHub Repository
+👉 https://github.com/kirtibi/Megamall-website
